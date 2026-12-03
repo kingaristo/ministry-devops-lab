@@ -14,7 +14,7 @@ class PortalHandler(BaseHTTPRequestHandler):
             self.send_response(200)
             self.send_header("Content-Type", "text/plain")
             self.end_headers()
-            self.wfile.write(b"Ministry Administrative Services Portal")
+            self.wfile.write(b"Ministry Administrative Services Portal - CR-001")
             return
         self.send_response(404)
         self.end_headers()

@@ -29,6 +29,7 @@ class PortalTests(unittest.TestCase):
     def test_home_endpoint(self):
         with urlopen(f"http://127.0.0.1:{self.port}/", timeout=5) as response:
             self.assertEqual(response.status, 200)
+            self.assertEqual(response.read(), b"Ministry Administrative Services Portal - CR-001")
 
     def test_unknown_endpoint(self):
         with self.assertRaises(HTTPError) as context:
