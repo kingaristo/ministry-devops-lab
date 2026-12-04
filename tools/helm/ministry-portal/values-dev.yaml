@@ -1,7 +1,6 @@
 replicaCount: 2
+image:
+  tag: "cr001-abd813a"
 resources:
   requests: {cpu: "50m", memory: "64Mi"}
   limits: {cpu: "250m", memory: "128Mi"}
-
-image:
-  tag: ""
